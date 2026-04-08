@@ -16,7 +16,8 @@ Para correr este proyecto en tu máquina local, sigue estos pasos:
    python buscador.py
 3. **Realizar una búsqueda:**
    El código ejecutará automáticamente 3 consultas de prueba (Promedio, Asistencia y Fraude) y mostrará el Top 3 de artículos más relevantes.
-## 🧠 ¿Cómo funciona el algoritmo TF-IDF?
+   
+## ¿Cómo funciona el algoritmo TF-IDF?
 
 El proyecto utiliza el modelo **TF-IDF** (*Term Frequency - Inverse Document Frequency*), que es una técnica de recuperación de información que evalúa la relevancia de una palabra en un documento dentro de una colección.
 
@@ -28,7 +29,7 @@ El proyecto utiliza el modelo **TF-IDF** (*Term Frequency - Inverse Document Fre
 
 ---
 
-## 📊 Ejemplo de Ejecución y Resultados
+## Ejemplo de Ejecución y Resultados
 
 Al ejecutar el comando `python buscador.py`, el sistema procesa el dataset y arroja el siguiente ranking para las consultas de prueba:
 
